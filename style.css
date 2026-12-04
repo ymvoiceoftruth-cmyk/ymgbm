@@ -145,3 +145,100 @@ h1 span { color: var(--orange); }
   .status-pill { margin-left: 0; }
   .join-banner { margin-bottom: 40px; padding: 27px; flex-direction: column; align-items: flex-start; }
 }
+
+/* REGISTRATION PAGE */
+
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6fa;
+    padding: 25px;
+}
+
+.register-box {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.register-logo {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+.register-box h1 {
+    text-align: center;
+    color: #102b55;
+    margin-bottom: 8px;
+}
+
+.register-box p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.register-box label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #26364d;
+}
+
+.register-box input,
+.register-box select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+.terms input {
+    width: auto;
+}
+
+.register-box button {
+    width: 100%;
+    padding: 14px;
+    background: #f28c28;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-box button:hover {
+    background: #d97513;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.login-link a {
+    color: #f28c28;
+    font-weight: bold;
+    text-decoration: none;
+     }
